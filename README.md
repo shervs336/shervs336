@@ -11,7 +11,7 @@ I'm a passionate **Full Stack Web Developer** from the **Philippines 🇵🇭**,
 - 🔭 Currently exploring **Next.js, Nuxt.js, Go (Golang), Rust, and Supabase**
 - 🧠 Strong focus on clean architecture & maintainable code
 - 🤝 Open to collaboration on web apps, SaaS, and automation tools
-- 📫 Email: **sherwinsherwin.rhey.condez@gmail.com**
+- 📫 Email: **sherwinrheycondez@gmail.com**
 
 ---
 
