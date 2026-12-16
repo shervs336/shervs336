@@ -11,7 +11,7 @@ My background includes business-critical applications built with **PHP and Larav
 
 🌏 Based in the Philippines · Available for remote opportunities worldwide
 
-[Portfolio](https://www.sherwinrheycondez.com) · [LinkedIn](https://www.linkedin.com/in/sherwinrheycondez/) · [Email](mailto:sherwin@sherwinrheycondez.com)
+[Portfolio](https://www.sherwinrheycondez.com) · [LinkedIn](https://www.linkedin.com/in/sherwinrheycondez/) · [Email](mailto:sherwinrheycondez@gmail.com)
 
 ---
 
@@ -89,7 +89,7 @@ I'm open to **remote software development opportunities, freelance projects, and
 - 🌐 Portfolio: [sherwinrheycondez.com](https://www.sherwinrheycondez.com)
 - 💼 LinkedIn: [linkedin.com/in/sherwinrheycondez](https://www.linkedin.com/in/sherwinrheycondez/)
 - 💻 GitHub: [github.com/shervs336](https://github.com/shervs336)
-- ✉️ Email: [sherwin@sherwinrheycondez.com](mailto:sherwin@sherwinrheycondez.com)
+- ✉️ Email: [sherwinrheycondez@gmail.com](mailto:sherwinrheycondez@gmail.com)
 - 🤝 Upwork: [View my profile](https://www.upwork.com/freelancers/~0194d23b04e1345379)
 
 ---
