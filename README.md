@@ -1,79 +1,97 @@
-# 👋 Hi, I'm **Sherwin Rhey Condez**
-### 💻 Full Stack Web Developer | Freelancer | Lifelong Learner
 
-I'm a passionate **Full Stack Web Developer** from the **Philippines 🇵🇭**, building scalable, user-friendly web applications. I enjoy solving real-world problems, working with modern frameworks, and continuously improving my skills through freelance and personal projects.
+# Hi, I'm Sherwin Rhey Condez 👋
 
----
+### Senior Full Stack Developer | Web Applications · APIs · AI-Powered Products
 
-## 🚀 About Me
+I’m a software developer with **10+ years of experience** designing, building, and maintaining web applications for businesses.
 
-- 💼 Freelance **Full Stack Web Developer** on **Upwork**
-- 🔭 Currently exploring **Next.js, Nuxt.js, Go (Golang), Rust, and Supabase**
-- 🧠 Strong focus on clean architecture & maintainable code
-- 🤝 Open to collaboration on web apps, SaaS, and automation tools
-- 📫 Email: **sherwinrheycondez@gmail.com**
+I work across the full development lifecycle — from database design and backend architecture to frontend development, API integrations, testing, and deployment.
 
----
+My background includes business-critical applications built with **PHP and Laravel**, alongside modern full-stack projects using **Next.js, TypeScript, Go, and Python**.
 
-## 💼 Skills
+🌏 Based in the Philippines · Available for remote opportunities worldwide
 
-### Languages & Frameworks
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vue.js)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3)
+[Portfolio](https://www.sherwinrheycondez.com) · [LinkedIn](https://www.linkedin.com/in/sherwinrheycondez/) · [Email](mailto:sherwin@sherwinrheycondez.com)
 
 ---
 
-## 📊 GitHub Stats
+## What I Build
 
-<p align="center">
-  <img src="https://github-readme-stats-rho-nine-69.vercel.app/api?username=shervs336&show_icons=true&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats-rho-nine-69.vercel.app/api/top-langs/?username=shervs336&layout=compact&hide_border=true" height="160"/>
-</p>
+- **Full Stack Web Applications** — Business platforms, dashboards, SaaS products, and custom software.
+- **Backend Systems & APIs** — REST APIs, integrations, authentication, background jobs, and data processing.
+- **Application Modernization** — Maintaining, improving, and extending existing applications and legacy systems.
+- **AI-Powered Applications** — Research agents, document assistants, intelligent search, and practical AI integrations.
+- **Database & System Architecture** — Data modeling, application security, performance, and reliable system design.
 
-<p align="center">
-    <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats-theta-one-41.vercel.app?user=shervs336&hide_border=true" alt="GitHub Streak" /></a>
-</p>
+## Featured Projects
 
----
+A selection of projects demonstrating my work across full-stack development, backend engineering, and AI.
 
-## 👀 Profile Views
+| Project | Description | Technologies |
+|---|---|---|
+| [Lanternly](https://lanternly-research-agent.vercel.app) | AI research agent that searches sources and generates reports with linked citations. | Next.js, AI SDK, Gemini, Supabase |
+| [Tillread API](https://tillread-api.vercel.app) | Public REST API for converting bank CSV exports into structured JSON. | Hono, PostgreSQL, Zod, Vitest |
+| [Pinfold](https://pinfold-realtime-board.vercel.app) | Collaborative Kanban board with real-time presence, cursors, and role-based access. | Next.js, Supabase Realtime, PostgreSQL |
+| [Kettlefold Coffee](https://kettlefold-coffee.vercel.app) | E-commerce storefront with payment processing, order handling, and AI-powered product search. | Next.js, Stripe, Supabase |
+| [Groundnote](https://groundnote-docs.vercel.app) | Document assistant with source citations and a published evaluation suite. | Next.js, AI SDK, Transformers.js |
+| [Ferrypost](https://ferrypost.onrender.com) | Webhook delivery service with retries, signed events, and a replayable dead-letter queue. | Go, PostgreSQL, Docker |
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shervs336&style=flat" />
-</p>
-
----
-
-## 📌 Featured Projects
-
-| Project | Tech | Description |
-|-------|------|-------------|
-| **financial_planning** | HTML | Personal budget & financial planning app |
-| **react_tasker** | React, TypeScript | Task management application |
-| **my-portfolio-site** | Laravel Blade | Personal portfolio website |
-| **laravel-vue-todo-app** | Laravel, Vue | Full-stack todo application |
-| **svelte-todo** | Svelte | Lightweight productivity app |
-
-👉 *More projects are pinned on my profile.*
+**Explore more projects and technical case studies:**  
+[www.sherwinrheycondez.com](https://www.sherwinrheycondez.com)
 
 ---
 
-## 🌐 Connect With Me
+## Technical Skills
 
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=flat&logo=github&logoColor=white)](https://github.com/shervs336)
-[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/sherwinrheycondez?mp_source=share)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/shervs336)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF69B4?style=flat&logo=about.me)](https://sherwinrheycondez.com)
+**Backend Development**
+- PHP, Laravel, CodeIgniter, Symfony, Node.js, Go, Python
+- REST API design, authentication, integrations, background processing
+
+**Frontend Development**
+- JavaScript, TypeScript, React, Next.js, Vue.js
+- HTML, CSS, Tailwind CSS, Bootstrap
+
+**Databases**
+- PostgreSQL, MySQL, Microsoft SQL Server
+- Supabase, database design, query optimization
+
+**AI & Automation**
+- AI SDKs, LLM integrations, RAG, AI agents
+- Python-based services and workflow automation
+
+**Infrastructure & Tools**
+- Linux, Docker, Nginx, Apache
+- AWS, DigitalOcean, Cloudflare, Vercel
+- Git, GitHub Actions, CI/CD
 
 ---
 
-> 🚀 *Keep learning, keep building, and keep shipping.*
+## How I Approach Software Development
+
+I value software that solves real problems and remains maintainable as it grows.
+
+My approach emphasizes:
+
+- Clear architecture and maintainable code
+- Secure APIs and reliable data handling
+- Practical testing and measurable quality
+- Performance, accessibility, and usability
+- Thoughtful use of AI and automation
+
+I also use AI-assisted development tools as part of my workflow, while keeping engineering decisions, code quality, and verification central to the process.
+
+---
+
+## Let's Connect
+
+I'm open to **remote software development opportunities, freelance projects, and international collaborations**.
+
+- 🌐 Portfolio: [sherwinrheycondez.com](https://www.sherwinrheycondez.com)
+- 💼 LinkedIn: [linkedin.com/in/sherwinrheycondez](https://www.linkedin.com/in/sherwinrheycondez/)
+- 💻 GitHub: [github.com/shervs336](https://github.com/shervs336)
+- ✉️ Email: [sherwin@sherwinrheycondez.com](mailto:sherwin@sherwinrheycondez.com)
+- 🤝 Upwork: [View my profile](https://www.upwork.com/freelancers/~0194d23b04e1345379)
+
+---
+
+*Building useful software, solving real problems, and continuously improving the craft.*
